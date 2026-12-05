@@ -1,5 +1,5 @@
-def star_01():
-    with open("day02.txt") as file:
+def star_1():
+    with open("input") as file:
         ops = file.read()
         nexts = "oygbvr"
         counter = 0
@@ -9,8 +9,8 @@ def star_01():
             nexts = nexts[index:] + nexts[:index]
         print(counter)
 
-def star_02():
-    with open("day02.txt") as file:
+def star_2():
+    with open("input") as file:
         ops = list(file.read()[:-1])
         nexts = "oygbvr"
         counter = 0
@@ -22,4 +22,5 @@ def star_02():
         print(counter)
 
 if __name__ == "__main__":
-    star_02()
+    star_1()
+    star_2()

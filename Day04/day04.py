@@ -25,7 +25,7 @@ def min_print(line: str):
     return nb
 
 def star_1():
-    with open("day04.txt") as file:
+    with open("input") as file:
         lines = file.read().split('\n')[:-1]
         counter = 0
         for line in lines:
@@ -33,10 +33,11 @@ def star_1():
         print(counter)
 
 def star_2():
-    with open("day04.txt") as file:
+    with open("input") as file:
         lines = file.read().split('\n')[:-1]
         line = "".join(lines)
         print(min_print(line))
 
-star_1()
-star_2()
+if __name__ == "__main__":
+    star_1()
+    star_2()

@@ -21,7 +21,7 @@ def detect_square_advanced(lines, h: int, l: int):
     return counter
 
 def star(star: int):
-    with open("day03.txt") as file:
+    with open("input") as file:
         lines = file.read().split('\n')[:-1]
         counter = 0
         for h in range(len(lines)):
